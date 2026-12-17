@@ -1,0 +1,11 @@
+# THE SYSTEM
+An original offline-first personal RPG and financial tracker. Pure static HTML/CSS/JS, no backend or analytics. Financial records are kept in browser local storage; export JSON backups. GitHub Pages hosts only the generic code, not your records. Do not commit backups to this public repository.
+
+## Install
+Open the Pages URL in Safari, then Share > Add to Home Screen. Visit while online once for offline caching.
+
+## Included
+Quest creation and deadlines, XP and ranks, skills, reward shop, personal/business ledgers with internal transfers, monthly budgets, basic cash flow insights, CSV imports (date,account,type,amount,category,note), savings goals and allocation tracking, driving sessions and manual/foreground GPS distance, expenses and estimates, JSON backup.
+
+## Limits
+No guaranteed background GPS on iPhone, no automatic bank connection, no native notifications, no recurring quest or transaction engine, no formal accrual accounting or tax reports. Data is a local unencrypted browser record; device security and backups are necessary. Profit estimates use user-entered rates. Mixed session net includes all costs and is not a separate inDrive-only profit estimate. GPS is optional and never needs to be interacted with while moving.
