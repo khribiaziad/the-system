@@ -9,3 +9,6 @@ Quest creation and deadlines, XP and ranks, skills, reward shop, personal/busine
 
 ## Limits
 No guaranteed background GPS on iPhone, no automatic bank connection, no native notifications, no recurring quest or transaction engine, no formal accrual accounting or tax reports. Data is a local unencrypted browser record; device security and backups are necessary. Profit estimates use user-entered rates. Mixed session net includes all costs and is not a separate inDrive-only profit estimate. GPS is optional and never needs to be interacted with while moving.
+
+## Frida and automatic quest engine
+On first launch each local day, Frida assigns a configurable daily mission plan and a weekly milestone. The engine rotates storylines using recent quest history. You may swap or skip missions without a penalty, ask for short tasks or optional timed challenges, and request a flexible-income opportunity. Frida is a local rule-based interface, not the connected ChatGPT Dot; a summary export supports voluntary sharing with ChatGPT Frida. Missions are generated when opening the app (or at day rollover while open), not by background push notification.
